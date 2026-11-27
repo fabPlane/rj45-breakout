@@ -41,7 +41,7 @@ Ethernet PHY.
 | Smallest drill | 0.89 mm |
 | Parts | all through-hole |
 
-![Jack opening at the board edge](renders/jack-front.png)
+![Header side](renders/header-side.png)
 
 ## Bill of materials
 
