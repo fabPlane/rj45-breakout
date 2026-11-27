@@ -1,0 +1,78 @@
+{
+  "contract": "fabplane.project-bom.v1",
+  "projectId": "prj_mwyfjp6h6f0aef9ec8",
+  "manifestSha256": null,
+  "lines": [
+    {
+      "source": "pcb",
+      "kind": "pcb",
+      "refs": [
+        "J1"
+      ],
+      "name": "RJ45 8P8C shielded (Amphenol RJHSE-5380)",
+      "qty": 1,
+      "footprint": "Connector_RJ:RJ45_Amphenol_RJHSE5380"
+    },
+    {
+      "source": "pcb",
+      "kind": "pcb",
+      "refs": [
+        "J2"
+      ],
+      "name": "1x09 2.54mm header",
+      "qty": 1,
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": null,
+      "name": "Main board",
+      "directory": ".",
+      "instanceIds": [],
+      "multiplier": 1,
+      "status": "native-schematic",
+      "componentCount": 2,
+      "sourceRevision": "307fffdf8ccd01c0b890a04efc0b4c54cb9ccb1b07ff64b99d86bf7a1f76b051",
+      "sourceFiles": [
+        {
+          "path": "board.kicad_sch",
+          "sha256": "a3d71e32b133c292715b076bdce0adbe198efb5ab291c7cbfaccbae3d42414f1"
+        },
+        {
+          "path": "board.kicad_pro",
+          "sha256": "e8766bd2d90ecf97489c5185cd90db1b9a78c7b7de459da9fd7aefde9a7c37df"
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "path": "board.kicad_pcb",
+      "sha256": "9538ee8cf967d26fe092dee5114c4aee6bb42547709d5e080dfa4e69c3d598dd"
+    },
+    {
+      "path": "board.kicad_pro",
+      "sha256": "e8766bd2d90ecf97489c5185cd90db1b9a78c7b7de459da9fd7aefde9a7c37df"
+    },
+    {
+      "path": "board.kicad_sch",
+      "sha256": "a3d71e32b133c292715b076bdce0adbe198efb5ab291c7cbfaccbae3d42414f1"
+    }
+  ],
+  "absentInputs": [
+    "fabplane.assembly.json",
+    "project.parts.json"
+  ],
+  "revision": "d7c95a38b2f69764c855d94db111a284ac1bb5a8780ba7cd0679b9c6790d5835",
+  "capturedAt": "2026-11-27T03:45:11.830Z",
+  "complete": true,
+  "notes": [
+    "Quantities use declared physical instances. Off-board hardware is counted once per project.",
+    "Native BOM exclusions are respected. Source coverage is separate from PCB parity, electrical checks and purchasing readiness."
+  ],
+  "export": {
+    "mode": "physical_purchase",
+    "artifactSha256": "16d443d2595b9fce9510f4cd89c8268a7755d9d104c4f9fe14b08f6cd0eb8156"
+  }
+}

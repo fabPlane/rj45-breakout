@@ -1,0 +1,17 @@
+{
+  "contract": "fabplane.cam-inventory.v1",
+  "pcbSha256": "9538ee8cf967d26fe092dee5114c4aee6bb42547709d5e080dfa4e69c3d598dd",
+  "options": {
+    "format": "excellon",
+    "separatePthNpth": true,
+    "mapFormat": "svg",
+    "report": true
+  },
+  "files": [
+    "board-NPTH-drl_map.svg",
+    "board-NPTH.drl",
+    "board-PTH-drl_map.svg",
+    "board-PTH.drl",
+    "drill-report.txt"
+  ]
+}

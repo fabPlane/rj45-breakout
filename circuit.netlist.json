@@ -1,0 +1,147 @@
+{
+  "netlist": {
+    "components": [
+      {
+        "ref": "J1",
+        "value": "RJ45 8P8C shielded (Amphenol RJHSE-5380)",
+        "footprint": "Connector_RJ:RJ45_Amphenol_RJHSE5380",
+        "libSource": {
+          "lib": "Connector",
+          "part": "RJ45_Shielded"
+        }
+      },
+      {
+        "ref": "J2",
+        "value": "1x09 2.54mm header",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+        "libSource": {
+          "lib": "Connector_Generic",
+          "part": "Conn_01x09"
+        }
+      }
+    ],
+    "nets": [
+      {
+        "name": "RJ1",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "1"
+          },
+          {
+            "ref": "J2",
+            "pin": "1"
+          }
+        ]
+      },
+      {
+        "name": "RJ2",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "2"
+          },
+          {
+            "ref": "J2",
+            "pin": "2"
+          }
+        ]
+      },
+      {
+        "name": "RJ3",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "3"
+          },
+          {
+            "ref": "J2",
+            "pin": "3"
+          }
+        ]
+      },
+      {
+        "name": "RJ4",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "4"
+          },
+          {
+            "ref": "J2",
+            "pin": "4"
+          }
+        ]
+      },
+      {
+        "name": "RJ5",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "5"
+          },
+          {
+            "ref": "J2",
+            "pin": "5"
+          }
+        ]
+      },
+      {
+        "name": "RJ6",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "6"
+          },
+          {
+            "ref": "J2",
+            "pin": "6"
+          }
+        ]
+      },
+      {
+        "name": "RJ7",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "7"
+          },
+          {
+            "ref": "J2",
+            "pin": "7"
+          }
+        ]
+      },
+      {
+        "name": "RJ8",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "8"
+          },
+          {
+            "ref": "J2",
+            "pin": "8"
+          }
+        ]
+      },
+      {
+        "name": "SHIELD",
+        "nodes": [
+          {
+            "ref": "J1",
+            "pin": "SH"
+          },
+          {
+            "ref": "J2",
+            "pin": "9"
+          }
+        ]
+      }
+    ]
+  },
+  "board": {
+    "widthMm": 30,
+    "heightMm": 32
+  }
+}

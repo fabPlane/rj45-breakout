@@ -1,0 +1,8 @@
+{
+  "units": "mm",
+  "origin": "absolute PCB origin",
+  "x": "PCB +X",
+  "y": "negative PCB Y (up in exported top view)",
+  "side": "native CSV top/bottom",
+  "rotation": "native KiCad CSV degrees; preserve and compare with a fresh native export"
+}

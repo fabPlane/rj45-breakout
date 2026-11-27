@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "prj_mwyfjp6h6f0aef9ec8",
+  "name": "rj45-breakout",
+  "createdAt": "2026-11-27T03:36:48.185Z",
+  "updatedAt": "2026-11-27T03:36:48.185Z",
+  "board": {
+    "layers": 2
+  },
+  "agent": {},
+  "allowedDrcWarnings": []
+}

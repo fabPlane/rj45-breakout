@@ -1,0 +1,3 @@
+Kind,Source,Reference,Value,Quantity,Footprint,MPN,Manufacturer,Notes
+pcb,pcb,J1,RJ45 8P8C shielded (Amphenol RJHSE-5380),1,Connector_RJ:RJ45_Amphenol_RJHSE5380,,,
+pcb,pcb,J2,1x09 2.54mm header,1,Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical,,,
